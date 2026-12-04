@@ -1,0 +1,187 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/*-----------------Index-----------------*/
+.body-index {
+  background-color: black;
+}
+.hero-image {
+  background-image: url("../images/Logo.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.hero-text h1 {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  text-align: center;
+  color: black;
+  font-size: 40px;
+  margin: 0;
+}
+.hero-text button {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%); /* Center the button horizontally */
+  border-radius: 15px;
+  background-color: white;
+  color: black;
+  padding: 15px 32px;
+  font-size: 20px;
+  border: 1px solid black;
+  cursor: pointer;
+}
+/*-----------------Game-----------------*/
+.game-body {
+  background-color: black;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.headerGame {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px; 
+  background-color: black;
+
+}
+
+.logoGame {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 8px;
+  font-size: 20px;
+}
+.menu a {
+  display: block;
+  padding: 10px 16px;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.menu a:hover,
+.menu a.active {
+  background-color: #F08A4B;
+}
+/* world crafting*/
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 70px 8%;
+  min-height: 400px;
+}
+
+/* TEXT */
+.section-text {
+  flex: 1;
+}
+
+.section-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #e6a23c;
+}
+
+.section-text p {
+    font-size: 25px;
+    line-height: 1.7;
+}
+
+
+/* IMAGES */
+.section-image {
+    flex: 1;
+}
+
+.section-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* skilltry */
+.section.reverse {
+  flex-direction: row-reverse;
+}
+/*-----------------contact-----------------*/
+.contact-body {
+  background-color: black;
+}
+
+.contact-body h1,h2,h3,form {
+  place-items: center;
+  text-align: center;
+  color: white;
+  
+}
+.contact-body h3,p {
+
+  color: white;
+  
+}
+
+/*-----------------Specs-----------------*/
+.specs-body {
+  font-family:Arial, Helvetica, sans-serif ;
+  font-size: 29px;
+  background-image: url("../images/spec.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.specs-body h1,h2,p {
+  place-items: center;
+  text-align: center;
+  color: white;
+  
+}
+.specs-body text{
+  color: white;
+}
+
+.specs-body ul {
+  text-align: center;
+  list-style-position: inside;
+  color: white;
+  
+  padding: 0;
+}
+
+.specs-body img {
+  max-width: 100%;
+  height: auto;
+  object-fit: fill;
+}
+
